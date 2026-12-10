@@ -8,17 +8,17 @@ Board meetings go wrong when the materials show up late and the hard news arrive
 
 The structure comes from [Byron Deeter (@bdeeter), partner at Bessemer Venture Partners](https://x.com/bdeeter/status/2130751912144257199), in his thread on how great CEOs run board meetings.
 
-Byron's guidance on each slide comes from this thread. Anything else is labeled as a template suggestion.
+Every slide carries a "Byron's tip" strip drawn from this thread. Template suggestions are marked in each slide's speaker notes.
 
 His reply on meeting length: https://x.com/bdeeter/status/2130928724937937408
 
-His closing post, as printed on the credits slide:
+His closing post (the credits slide quotes a short excerpt):
 
 > The best part of private company board meetings is that they can be strategic and engaging...and are usually quite intellectually engaging and fun. Ideally they only require modest preparation yet yield real benefits for the full team, so craft your agenda and goals.
 
 ## What's inside
 
-The deck is [board-meeting-deck-v1.pptx](deck/board-meeting-deck-v1.pptx), with a PDF of the same slides at [board-meeting-deck-v1.pdf](deck/board-meeting-deck-v1.pdf). Click a slide name for the preview.
+The deck is [board-meeting-deck-v2.pptx](deck/board-meeting-deck-v2.pptx), with a PDF of the same slides at [board-meeting-deck-v2.pdf](deck/board-meeting-deck-v2.pdf). Every slide has a "Byron's tip" strip with his guidance for that part of the meeting. Click a slide name for the preview.
 
 | Slide | What it covers |
 | --- | --- |
@@ -34,7 +34,7 @@ The deck is [board-meeting-deck-v1.pptx](deck/board-meeting-deck-v1.pptx), with 
 | [10. Executive sessions](assets/previews/slide-10.jpg) | The team steps out, the CEO and founders step out while the board talks through feedback, then the CEO comes back in to hear it directly. |
 | [11. Between meetings ('No surprises')](assets/previews/slide-11.jpg) | Calls, texts, and emails that keep everyone current, with bad news shared right away. |
 | [12. Appendix](assets/previews/slide-12.jpg) | The formal votes, and the financials, option grants, prior minutes, and other approvals that go out a few days before. |
-| [13. Credits](assets/previews/slide-13.jpg) | Byron Deeter's closing line, the thread link, and the note that anything else is a template suggestion. |
+| [13. Credits](assets/previews/slide-13.jpg) | A short quote from Byron Deeter's closing post, the thread link, and where the tips and template suggestions come from. |
 
 The numbers in the deck are placeholders. Anything in square brackets, including dates, times, counts, chart figures, and vote results, needs your own figure. Byron's timings are printed as his guidance: pre-reads a few days before, the deck at least 36 hours before, about 2 hours early on, and a full morning or afternoon, only quarterly, at later stage or pre-IPO.
 
@@ -53,7 +53,7 @@ Checklists and the thread quotes under each template are in the [email index](em
 
 ## How to use
 
-Download [board-meeting-deck-v1.pptx](deck/board-meeting-deck-v1.pptx) and replace the placeholders. A PDF of the same deck is [board-meeting-deck-v1.pdf](deck/board-meeting-deck-v1.pdf). Or open the [Google Slides version](https://docs.google.com/presentation/d/19mE3-wVkAsP-nxNOJ2Bl5gaFy7ETttjDn7xf8yV6NjM/edit) and use File > Make a copy. The emails are in the files linked above, and in this [Google Doc](https://docs.google.com/document/d/1I4dlrv2PsQbX6Dh3APLmXoT63aEpGa9D7HW_EENVaPo/edit).
+Download [board-meeting-deck-v2.pptx](deck/board-meeting-deck-v2.pptx) and replace the placeholders. A PDF of the same deck is [board-meeting-deck-v2.pdf](deck/board-meeting-deck-v2.pdf). Or open the [Google Slides version](https://docs.google.com/presentation/d/19mE3-wVkAsP-nxNOJ2Bl5gaFy7ETttjDn7xf8yV6NjM/edit) and use File > Make a copy. That copy still has the v1 design until it is re-imported from the v2 file. The emails are in the files linked above, and in this [Google Doc](https://docs.google.com/document/d/1I4dlrv2PsQbX6Dh3APLmXoT63aEpGa9D7HW_EENVaPo/edit).
 
 These Google files may need their sharing opened before others can access them.
 
