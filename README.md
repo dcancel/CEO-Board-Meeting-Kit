@@ -42,10 +42,10 @@ The numbers in the deck are placeholders. Anything in square brackets, including
 
 | When | What goes out | Template |
 | --- | --- | --- |
-| Between meetings | Calls, texts, and emails that keep the board current | [3a. Between-meetings update](emails/03a-between-meetings-update.md) |
-| Between meetings, right away | Bad news, shared as soon as you can | [3b. Bad news, sent fast](emails/03b-bad-news-sent-fast.md) |
 | A few days before | Financials, option grants, prior minutes, other approvals | [1. Pre-read and approvals packet](emails/01-pre-read-and-approvals-packet.md) |
 | At least 36 hours before | The board deck, so directors can read and prepare | [2. Board deck send](emails/02-board-deck-send.md) |
+| Between meetings | Calls, texts, and emails that keep the board current | [3a. Between-meetings update](emails/03a-between-meetings-update.md) |
+| Between meetings, right away | Bad news, shared as soon as you can | [3b. Bad news, sent fast](emails/03b-bad-news-sent-fast.md) |
 
 Byron does not give an exact number of days for "a few days before." He also puts the pre-read materials and the deck in the same post, so you could send them in one email. These templates split them into two sends so each one hits its own deadline. If you combine them, send by the 36-hour mark.
 
