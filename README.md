@@ -53,7 +53,7 @@ Checklists and the thread quotes under each template are in the [email index](em
 
 ## How to use
 
-Download [board-meeting-deck-v2.pptx](deck/board-meeting-deck-v2.pptx) and replace the placeholders. A PDF of the same deck is [board-meeting-deck-v2.pdf](deck/board-meeting-deck-v2.pdf). Or open the [Google Slides version](https://docs.google.com/presentation/d/19mE3-wVkAsP-nxNOJ2Bl5gaFy7ETttjDn7xf8yV6NjM/edit) and use File > Make a copy. That copy still has the v1 design until it is re-imported from the v2 file. The emails are in the files linked above, and in this [Google Doc](https://docs.google.com/document/d/1I4dlrv2PsQbX6Dh3APLmXoT63aEpGa9D7HW_EENVaPo/edit).
+Download [board-meeting-deck-v2.pptx](deck/board-meeting-deck-v2.pptx) and replace the placeholders. A PDF of the same deck is [board-meeting-deck-v2.pdf](deck/board-meeting-deck-v2.pdf). Or open the [Google Slides version](https://docs.google.com/presentation/d/19mE3-wVkAsP-nxNOJ2Bl5gaFy7ETttjDn7xf8yV6NjM/edit) and use File > Make a copy. The emails are in the files linked above, and in this [Google Doc](https://docs.google.com/document/d/1I4dlrv2PsQbX6Dh3APLmXoT63aEpGa9D7HW_EENVaPo/edit).
 
 These Google files may need their sharing opened before others can access them.
 
