@@ -1,6 +1,9 @@
 # 3b. Bad news, sent fast
 
-When to send: Right away, as soon as you know. Do not hold it for the next board meeting.
+**When to send:** Right away, as soon as you know. Do not hold it for the next board meeting.
+**Goes with deck slide:** [11. No surprises](../assets/previews/slide-11.jpg)
+
+> **Byron's tip —** “Especially share the bad news right away whenever possible. There shouldn't be surprises in the BOD meetings if folks are prepared and there generally don't need to be 1:1 calls to "pre-sell" the board in the regular flow.”
 
 ## Email
 
@@ -24,6 +27,12 @@ Call me if you want to talk it through: [phone].
 
 ## Attachments checklist
 
-☐  Optional: [supporting numbers]
+- [ ] Optional: [supporting numbers]
 
-Byron's guidance: “Especially share the bad news right away whenever possible. There shouldn't be surprises in the BOD meetings if folks are prepared and there generally don't need to be 1:1 calls to "pre-sell" the board in the regular flow.”  (thread post on between meetings)
+## Notes
+
+- Template suggestion: log it in the "Bad news to share now" column on slide 11, with the date shared, and carry it into the lowlights on slide 2 of the next deck.
+
+---
+
+Framework: Byron Deeter (@bdeeter), Bessemer Venture Partners · [thread](https://x.com/bdeeter/status/2130751912144257199)
